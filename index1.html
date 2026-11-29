@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO</title>
+</head>
+
+<body style="margin:0; padding:20px; display:flex; justify-content:center; background-color:#f6f6f8; font-family:Arial;">
+
+<div id="main" style="width:1000px; height:auto; background:linear-gradient(135deg,#141e30,#243b55); border-radius:10px; color:white; padding:10px; font-size:18px;">
+
+    
+    <div style="height:210px; width:100%; display:flex;">
+
+        <div id="personal" style="width:800px; height:200px; background:linear-gradient(135deg,#000428,#004e92); border:2px solid cyan; border-radius:10px; padding:10px; box-sizing:border-box;">
+        </div>
+
+        <div style="height:200px; width:250px; margin-left:10px;">
+            <img src="isha.jpeg" alt="My Profile" style="height:200px; width:250px; border-radius:10px; border:2px solid cyan; box-sizing:border-box;">
+        </div>
+
+    </div>
+
+    
+    <div style="width:100%; display:flex;">
+
+        
+        <div id="leftContent" style="height:auto; width:300px; border:2px solid cyan; background:linear-gradient(135deg,#000428,#004e92); border-radius:10px; padding:5px; box-sizing:border-box;">
+        </div>
+
+        
+        <div id="rightContent" style="height:auto; width:700px; background:linear-gradient(135deg,#004e92,#000428); border:2px solid cyan; border-radius:10px; margin-left:10px; padding:10px; box-sizing:border-box;">
+        </div>
+
+    </div>
+
+    <center>
+        <br>
+        <button onclick="welcomeMessage()" onmouseover="this.style.backgroundColor='white'" onmouseout="this.style.backgroundColor='cyan'" style="background-color:cyan; color:black; border:none; padding:12px 25px; border-radius:5px; cursor:pointer; font-size:18px;">
+            Click Me
+        </button>
+    </center>
+
+</div>
+
+<script>
+
+
+let personal = {
+    name: "Bijaya Priyadarsini Biswal",
+    email: "bijayapriyadarsinibiswal@gmail.com",
+    phone: "8260504350"
+};
+
+
+document.getElementById("personal").innerHTML = `
+
+    <h3 style="color:cyan;">MY PORTFOLIO</h3>
+
+    Name: ${personal.name} <br><br>
+
+    Email ID: ${personal.email} <br><br>
+
+    Phone No: ${personal.phone}
+
+`;
+
+
+
+let left = `
+
+    <div style="border:2px solid white; padding:5px; margin-bottom:5px;">
+
+        <h4 style="color:cyan;">Skills</h4>
+
+        <div style="height:2px; width:200px; background-color:white;"></div>
+
+        <p>Technical Skills</p>
+
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Python</li>
+            <li>Android</li>
+            <li>C++</li>
+        </ul>
+
+        <p>Tools & Technologies</p>
+
+        <ul>
+            <li>VS Code</li>
+            <li>MS Excel</li>
+            <li>MS Word</li>
+            <li>MS PowerPoint</li>
+            <li>Android Studio</li>
+            <li>Canva</li>
+        </ul>
+
+        <p>Soft Skills</p>
+
+        <ul>
+            <li>Problem Solving</li>
+            <li>Graphic Design</li>
+            <li>Communication</li>
+            <li>Teamwork</li>
+        </ul>
+
+    </div>
+
+
+    <div style="border:2px solid white; margin-bottom:5px; padding:5px;">
+
+        <h4 style="color:cyan;">Education</h4>
+
+        <p>
+            Creative Techno College, Angul
+            <br>
+            B.Sc Computer Science - 75%
+        </p>
+
+        <p>
+            Siddhi Binayak Higher Secondary School, Angul
+            <br>
+            70.5%
+        </p>
+
+        <p>
+            D.A.V Public School, Ananta Vihar, Talcher
+            <br>
+            61%
+        </p>
+
+    </div>
+
+
+    <div style="border:2px solid white; padding:5px;">
+
+        <h4 style="color:cyan;">Certificates</h4>
+
+        <ul>
+            <li>C++ Internship - Opentechz</li>
+            <li>Data Science Using Python - Scaler Masterclass</li>
+            <li>Masterclass in Python - Pantech Solutions</li>
+            <li>Graphic Design - Static Consultancy</li>
+        </ul>
+
+    </div>
+
+`;
+
+document.getElementById("leftContent").innerHTML = left;
+
+
+
+let right = `
+
+    <div style="border:2px solid white; padding:5px; margin-bottom:5px;">
+
+        <h4 style="color:cyan;">Professional Summary</h4>
+
+        <p>
+            Motivated and creative Web & Android Developer with
+            Graphic Design skills, possessing knowledge of HTML,
+            CSS, JavaScript, and Android development. Skilled in
+            creating responsive, user-friendly websites and mobile
+            applications with a strong focus on clean design and
+            functionality. A quick learner with good problem-solving
+            abilities, creativity, and a strong interest in developing
+            modern digital solutions.
+        </p>
+
+    </div>
+
+
+    <div style="border:2px solid white; padding:5px; margin-bottom:5px;">
+
+        <h4 style="color:cyan;">Projects</h4>
+
+        <p>
+            <b>1. Job-Portal Management using WT</b>
+            <br><br>
+
+            This project is a Job Portal developed using HTML,
+            CSS, JavaScript, and PHP. It consists of two sides:
+            a user side and a server side. Candidates can view
+            job listings and apply for jobs easily. Administrators
+            can manage applicant details and applications.
+        </p>
+
+        <p>
+            <b>2. Tic-Tac-Toe Using WT</b>
+            <br><br>
+
+            This project is a digital Tic-Tac-Toe game developed
+            using HTML, CSS, and JavaScript. It features an
+            interactive user interface with animated effects.
+            Players take turns marking the grid, and the system
+            automatically checks for a winner or a draw.
+        </p>
+
+    </div>
+
+
+    <div style="border:2px solid white; padding:5px;">
+
+        <h4 style="color:cyan;">Additional Information</h4>
+
+        <p>
+            Language: English, Hindi, Odia
+            <br><br>
+
+            Interests: Coding, Graphic Design
+            <br><br>
+
+            Declaration: I hereby declare that the information
+            provided in this resume is true and correct to the
+            best of my knowledge and belief.
+        </p>
+
+    </div>
+
+`;
+
+document.getElementById("rightContent").innerHTML = right;
+
+
+
+function welcomeMessage() {
+
+    alert("Welcome to Bijaya Priyadarsini Biswal's Portfolio!");
+
+}
+
+</script>
+
+</body>
+</html>
